@@ -11,3 +11,5 @@
 ###### and general text
 
 Not too bad
+
+![Image of Octdrey Catburn](https://octodex.github.com/images/yaktocat.png)

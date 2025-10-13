@@ -12,4 +12,11 @@
 
 Not too bad
 
-![Image of Octdrey Catburn](https://octodex.github.com/images/yaktocat.png)
+![Image of Octdrey Catburn](https://octodex.github.com/images/octdrey-catburn.jpg)
+
+Example of PYTHON code in markdown:
+
+```python
+first_name="Elisa"
+print(first_name)
+```

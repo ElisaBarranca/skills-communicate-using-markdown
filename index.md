@@ -22,7 +22,8 @@ print(first_name)
 
 **Step 4**
 
-- [ ] Set time to go to career fair
-- [ ] Update resume and cover letter
-- [ ] Update Portfolio
-- [ ] print 5 copies just in case
+- [ ]  Set time to go to career fair
+- [ ]  Update resume and cover letter
+- [ ]  Update Portfolio
+- [ ]  Print 5 copies just in case
+
